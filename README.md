@@ -1,13 +1,13 @@
 # Abdul Waheed  
 **AI/ML Engineer | Generative & Agentic AI | LLM Integration Specialist**
 
-I design and deploy intelligent systems that bring Generative and Agentic AI into production. My focus is on LLM-driven automation, context-aware agents, and scalable retrieval systems that convert research capabilities into measurable business outcomes. I work at the intersection of innovation and implementation—where models meet impact.
+I design and deploy intelligent systems that bring Generative and Agentic AI into production. My focus is on LLM-driven automation, context-aware agents, and scalable retrieval systems that convert research capabilities into measurable business outcomes. I work at the intersection of innovation and implementation where models meet impact.
 
 ---
 
 ## Professional Overview  
-- **Hubble42 Inc.** — Led the development of *MedBridge AI*, a GPT-4 and Model Context Protocol (MCP) powered healthcare assistant automating medical triage, scheduling, and workflow orchestration.  
-- **codSeed** — Built production-grade NLP and RAG pipelines for enterprise clients, including multilingual moderation systems, summarization engines, and PDF-based knowledge assistants.  
+- **Hubble42 Inc.**: Led the development of *MedBridge AI*, a GPT-4 and Model Context Protocol (MCP) powered healthcare assistant automating medical triage, scheduling, and workflow orchestration.  
+- **codSeed**: Built production-grade NLP and RAG pipelines for enterprise clients, including multilingual moderation systems, summarization engines, and PDF-based knowledge assistants.  
 - Contributed to **Google Gemini (GAIA)** and **Twitter AI** initiatives, supporting multi-modal dataset creation, LLM evaluation, and prompt optimization for alignment.  
 - Drove CI/CD automation and model deployment pipelines, reducing release cycles and latency by up to 60%.  
 
@@ -22,7 +22,7 @@ I design and deploy intelligent systems that bring Generative and Agentic AI int
 
 ---
 
-## Selected Projects  
+## Projects  
 
 ### MedBridge AI — Agentic Healthcare Assistant  
 Developed an end-to-end healthcare automation platform integrating GPT-4 and MCP. The system autonomously handles triage, scheduling, and follow-ups while preventing double bookings through Google Calendar integration. Deployed with bilingual support and voice-to-text via Whisper, improving patient accessibility and reducing admin workload.
@@ -59,9 +59,7 @@ Designed and fine-tuned a multilingual hate speech and content moderation model 
 
 ---
 
-## Community & Recognition  
-- Contributor to **Google Gemini (GAIA)** and **Twitter AI (X)** alignment research  
-- **Ehsaas Undergraduate Scholarship** recipient  
+## Community & Recognition   
 - Leadership roles in **COMSATS Science Club** and **Calligraphy & Fine Arts Society**  
 
 ---
